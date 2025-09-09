@@ -17,7 +17,7 @@ def extract_sec_companies(exchange="nasdaq"):
     # Parse JSON
     data = response.json()
     # Tạo DataFrame
-    df = pd.DataFrame(data)
-    return df
+    df_sec = pd.DataFrame(data)
+    return df_sec
 
 

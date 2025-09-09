@@ -4,7 +4,9 @@ ALPHA_VANTAGE_KEY = "V5UXPIYH17JMBEV0"
 POLYGON_OHLC_KEY = "yhkDsjKIk_v9uvyppLKoEPw4TyxFQA1"
 
 # MySQL connection
-MYSQL_USER = "long1006"
-MYSQL_PASS = "100606"
-MYSQL_HOST = "hlong006"
-MYSQL_DB   = "hlong1006"
+MYSQL_CONFIG = {
+    "host" : "hlong1006",
+    "user" : "hlong1006",
+    "pass" : "100606" ,
+    "database"  : "da_kinh_te"
+}

@@ -1,5 +1,5 @@
 from extract.sec_api_extract import extract_sec_companies
-from transform.filings_transform import transform_sec_companies
+from transform.transform_sec import transform_sec_companies
 from load.mysql_load import load_to_mysql
 
 def run_pipeline():
